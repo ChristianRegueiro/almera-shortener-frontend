@@ -9,7 +9,7 @@ import { toast, Toaster } from "sonner";
 export default function Home() {
   const [url, setUrl] = useState("");
   const [shortUrl, setShortUrl] = useState<string | null>(null);
-  const API_BASE = "http://localhost:8000";
+  const API_BASE = "https://api.almera.es";
 
   const handleShorten = async () => {
     if (!url) {

@@ -13,7 +13,7 @@ export default function RedirectPage({
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const API_BASE = "http://localhost:8000";
+  const API_BASE = "https://api.almera.es";
 
   useEffect(() => {
     const redirect = async () => {
